@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>橙子 · Orange🍊 | 个人说明书</title>
+<meta name="description" content="橙子 · Orange🍊 的个人说明书：我是谁、我在做什么、怎么跟我沟通最有效。">
+<style>
+  :root {
+    --ink: #1b2233;
+    --ink-soft: #4b556b;
+    --paper: #faf7f1;
+    --card: #ffffff;
+    --line: rgba(27, 34, 51, .09);
+    --gold: #d9a441;
+    --gold-soft: #f3e3bf;
+    --night-1: #0b1024;
+    --night-2: #141c3a;
+    --night-3: #232c56;
+    --radius: 18px;
+    --max: 1040px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Segoe UI", system-ui, -apple-system, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative;
+    min-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    color: #f4f1ea;
+    background:
+      radial-gradient(1200px 600px at 78% 18%, rgba(94, 118, 199, .30), transparent 62%),
+      radial-gradient(900px 500px at 12% 82%, rgba(217, 164, 65, .14), transparent 60%),
+      linear-gradient(180deg, var(--night-1) 0%, var(--night-2) 55%, var(--night-3) 100%);
+  }
+  #stars { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .hero-inner {
+    position: relative;
+    z-index: 1;
+    width: min(var(--max), 100% - 48px);
+    margin: 0 auto;
+    padding: 96px 0 72px;
+  }
+  .hero-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    letter-spacing: .32em;
+    text-transform: uppercase;
+    color: rgba(244, 241, 234, .62);
+    margin-bottom: 26px;
+  }
+  .hero-kicker::before {
+    content: "";
+    width: 28px;
+    height: 1px;
+    background: var(--gold);
+  }
+  .hero h1 {
+    font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(40px, 7vw, 76px);
+    line-height: 1.16;
+    letter-spacing: .02em;
+  }
+  .hero h1 em {
+    font-style: normal;
+    color: var(--gold);
+  }
+  .hero-tagline {
+    margin-top: 22px;
+    font-size: clamp(17px, 2.2vw, 22px);
+    color: rgba(244, 241, 234, .84);
+    max-width: 34em;
+  }
+  .hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 34px;
+  }
+  .hero-tags span {
+    font-size: 13.5px;
+    padding: 6px 14px;
+    border: 1px solid rgba(244, 241, 234, .22);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .05);
+    color: rgba(244, 241, 234, .88);
+    backdrop-filter: blur(4px);
+  }
+  .hero-meta {
+    position: absolute;
+    left: 0; right: 0; bottom: 26px;
+    z-index: 1;
+    width: min(var(--max), 100% - 48px);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12.5px;
+    letter-spacing: .08em;
+    color: rgba(244, 241, 234, .5);
+  }
+  .scroll-hint {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .scroll-hint::after {
+    content: "";
+    width: 1px; height: 26px;
+    background: linear-gradient(180deg, rgba(244,241,234,.7), transparent);
+  }
+
+  /* ---------- Nav ---------- */
+  .topnav {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    z-index: 5;
+    width: min(var(--max), 100% - 48px);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 0;
+    font-size: 14px;
+    color: rgba(244, 241, 234, .8);
+  }
+  .brand { font-weight: 600; letter-spacing: .06em; }
+  .topnav nav { display: flex; gap: 22px; }
+  .topnav a { text-decoration: none; opacity: .84; transition: opacity .2s; }
+  .topnav a:hover { opacity: 1; }
+
+  /* ---------- Sections ---------- */
+  main { width: min(var(--max), 100% - 48px); margin: 0 auto; padding: 84px 0 40px; }
+  section { padding: 58px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: none; }
+  .sec-label {
+    font-size: 12px;
+    letter-spacing: .28em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  .sec-title {
+    font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif;
+    font-size: clamp(26px, 3.6vw, 36px);
+    font-weight: 600;
+    letter-spacing: .02em;
+    margin-bottom: 26px;
+  }
+  .lede { font-size: 18px; color: var(--ink-soft); max-width: 46em; }
+
+  .quote {
+    font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif;
+    font-size: clamp(22px, 3vw, 30px);
+    line-height: 1.6;
+    padding: 26px 0 6px 26px;
+    border-left: 3px solid var(--gold);
+    color: var(--ink);
+    max-width: 34em;
+  }
+
+  .fact-list { display: grid; gap: 12px; margin-top: 30px; max-width: 46em; }
+  .fact {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 16px;
+    padding: 13px 0;
+    border-bottom: 1px dashed var(--line);
+    font-size: 16px;
+  }
+  .fact dt { color: var(--ink-soft); font-size: 14px; padding-top: 2px; }
+  .fact dd { margin: 0; }
+
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 8px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 26px 24px 24px;
+    box-shadow: 0 14px 34px -26px rgba(27, 34, 51, .35);
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 22px 40px -26px rgba(27, 34, 51, .45);
+  }
+  .card .ico { font-size: 22px; margin-bottom: 12px; }
+  .card h3 { font-size: 18px; margin-bottom: 8px; letter-spacing: .01em; }
+  .card p { font-size: 15px; color: var(--ink-soft); }
+
+  .points { display: grid; gap: 14px; max-width: 48em; margin-top: 6px; }
+  .point {
+    display: grid;
+    grid-template-columns: 34px 1fr;
+    gap: 14px;
+    align-items: start;
+  }
+  .point .num {
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: var(--gold);
+    font-size: 18px;
+    line-height: 1.9;
+  }
+  .point p { font-size: 16.5px; }
+
+  .do-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 6px; }
+  .do {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    font-size: 15.5px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .do .mark { color: var(--gold); font-weight: 700; flex: none; }
+
+  .boundaries { display: grid; gap: 10px; margin-top: 6px; max-width: 48em; }
+  .boundary {
+    display: flex;
+    gap: 12px;
+    font-size: 16px;
+    padding: 10px 0;
+  }
+  .boundary::before {
+    content: "—";
+    color: var(--gold);
+    flex: none;
+  }
+
+  .contact-card {
+    margin-top: 8px;
+    background: linear-gradient(135deg, var(--night-2), var(--night-3));
+    color: #f4f1ea;
+    border-radius: var(--radius);
+    padding: 38px 36px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .contact-card h3 { font-family: "Noto Serif SC", "Songti SC", serif; font-size: 24px; font-weight: 600; }
+  .contact-card p { color: rgba(244, 241, 234, .72); font-size: 15px; margin-top: 6px; }
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    background: var(--gold);
+    color: #1b2233;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 12px 26px;
+    border-radius: 999px;
+    transition: filter .2s, transform .2s;
+  }
+  .btn:hover { filter: brightness(1.06); transform: translateY(-1px); }
+
+  footer {
+    width: min(var(--max), 100% - 48px);
+    margin: 0 auto;
+    padding: 28px 0 56px;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 13px;
+    color: var(--ink-soft);
+  }
+
+  /* ---------- Reveal ---------- */
+  .reveal { opacity: 1; transform: none; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    html { scroll-behavior: auto; }
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 820px) {
+    .cards { grid-template-columns: 1fr; }
+    .do-grid { grid-template-columns: 1fr; }
+    .topnav nav { display: none; }
+    .hero-meta .scroll-hint { display: none; }
+    .fact { grid-template-columns: 92px 1fr; }
+    section { padding: 44px 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="topnav">
+    <a class="brand" href="../index.html" aria-label="返回 Orange 个人主页">← Orange🍊 · 返回主页</a>
+    <nav>
+      <a href="#about">关于我</a>
+      <a href="#doing">最近在做</a>
+      <a href="#how">做事方式</a>
+      <a href="#talk">怎么沟通</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-kicker">Personal Manual</div>
+    <h1>Orange🍊<br><em>个人说明书</em></h1>
+    <p class="hero-tagline">喜欢把复杂的事情弄明白，也喜欢背着相机去看星星。技术是兴趣，生活也值得认真对待。</p>
+    <div class="hero-tags">
+      <span>ISTJ</span>
+      <span>星空摄影</span>
+      <span>算法工程师</span>
+      <span>AI &amp; Agent</span>
+      <span>攀岩与徒步</span>
+    </div>
+  </div>
+  <div class="hero-meta">
+    <span>v0.3.0 · 2026-12-17 · 持续更新</span>
+    <span class="scroll-hint">往下看</span>
+  </div>
+</header>
+
+<main>
+  <section id="about" class="reveal">
+    <div class="sec-label">01 / About</div>
+    <h2 class="sec-title">关于我</h2>
+    <p class="lede">我是一名算法工程师，喜欢研究 AI、写代码，也喜欢摄影、健身、攀岩、徒步和旅行。即使有一天不再需要为了收入工作，我大概还是会想做些有意思的技术项目。</p>
+    <p class="quote">把事情做明白，也把日子过好。</p>
+    <dl class="fact-list">
+      <div class="fact"><dt>称呼</dt><dd>橙子 · Orange🍊</dd></div>
+      <div class="fact"><dt>MBTI</dt><dd>ISTJ（自我描述）。偏好事实、实例和清晰逻辑，但不认为四个字母能定义一个人。</dd></div>
+      <div class="fact"><dt>技术兴趣</dt><dd>人工智能、计算机视觉、自动化、个人知识管理与软件系统设计。</dd></div>
+      <div class="fact"><dt>生活兴趣</dt><dd>用相机记录风景和星空，去户外走走、攀岩和健身，也喜欢散步、看书、认真吃一顿饭。</dd></div>
+      <div class="fact"><dt>最近的思考</dt><dd>除了工作效率和长期积累，也在思考如何分配时间、选择真正长期需要的东西，以及怎样让日常生活更舒服。</dd></div>
+    </dl>
+  </section>
+
+  <section id="doing" class="reveal">
+    <div class="sec-label">02 / Now</div>
+    <h2 class="sec-title">最近在做的事</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="ico">◎</div>
+        <h3>多 Agent 协作工作台</h3>
+        <p>正在探索任务拆解、成员协作、进度追踪和验收反馈，试着把自己的技术兴趣转化成可复用的工作方法。</p>
+      </div>
+      <div class="card">
+        <div class="ico">◈</div>
+        <h3>统一记忆与知识管理</h3>
+        <p>希望记忆、项目状态和历史决策能够跨设备、跨 Agent 延续。正在设计长期可维护的体系，而不是每换一个工具就重新开始。</p>
+      </div>
+      <div class="card">
+        <div class="ico">✦</div>
+        <h3>星空摄影</h3>
+        <p>喜欢富士相机，也在学习观星、星图和夜间拍摄。最近尝试记录冬夜星空，并整理自己的观星知识。</p>
+      </div>
+      <div class="card">
+        <div class="ico">△</div>
+        <h3>运动与户外</h3>
+        <p>保持健身习惯，也喜欢攀岩、徒步和旅行。既享受规律的日常，也愿意偶尔去没去过的地方看看。</p>
+      </div>
+      <div class="card">
+        <div class="ico">◇</div>
+        <h3>个人技术实践</h3>
+        <p>关注开源工具和新的 AI 能力，但更在意它们能否解决真实问题。喜欢把现有项目当作可组合的模块，而不是不断更换整套工作流。</p>
+      </div>
+      <div class="card">
+        <div class="ico">☼</div>
+        <h3>认真生活</h3>
+        <p>给喜欢的事情留出时间，尝试以长期使用体验而不只是价格作消费判断，也在记录自己的想法如何随时间变化。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="reveal">
+    <div class="sec-label">03 / How I Work</div>
+    <h2 class="sec-title">我的做事方式</h2>
+    <div class="points">
+      <div class="point"><span class="num">01</span><p><strong>事实、证据、逻辑。</strong> 区分已验证的事实、假设和个人判断。重要结论欢迎独立复核，不必为了认同我而认同我。</p></div>
+      <div class="point"><span class="num">02</span><p><strong>先定义问题，再设计方案。</strong> 复杂任务先明确目标、约束和验收标准，必要时用具体问题把需求问清楚；简单任务直接做。</p></div>
+      <div class="point"><span class="num">03</span><p><strong>关注长期维护。</strong> 工具可以替换，知识、项目状态和经验应该持续积累。初始配置复杂一些可以接受，长期维护不应成为负担。</p></div>
+      <div class="point"><span class="num">04</span><p><strong>保留决策脉络。</strong> 不只记录最后选了什么，也记录为什么这样选、哪些方案被舍弃，以及观点如何变化。</p></div>
+      <div class="point"><span class="num">05</span><p><strong>从真实需求出发。</strong> 不为了追赶新产品而更换工作流。先看实际问题，再判断工具能提供多少价值。</p></div>
+    </div>
+  </section>
+
+  <section id="talk" class="reveal">
+    <div class="sec-label">04 / Talk To Me</div>
+    <h2 class="sec-title">怎么跟我沟通最有效</h2>
+    <div class="do-grid">
+      <div class="do"><span class="mark">→</span><span>就事论事、平等交流。不同意我可以直接说，给出理由，不需要迎合。</span></div>
+      <div class="do"><span class="mark">→</span><span>抽象观点最好配具体例子；建议尽量回答“具体怎么做、如何判断”。</span></div>
+      <div class="do"><span class="mark">→</span><span>复杂问题可以讨论和追问，但别把彼此关联的变量强行变成二选一。</span></div>
+      <div class="do"><span class="mark">→</span><span>任务型沟通先给结果，再说明依据、假设和限制；不确定的地方坦白说。</span></div>
+      <div class="do"><span class="mark">→</span><span>如果信息已经足够，就直接执行；只有关键条件缺失时才需要确认。</span></div>
+      <div class="do"><span class="mark">→</span><span>生活中的聊天不一定要有结论。有时候先听懂对方，比立即给解决方案更重要。</span></div>
+    </div>
+  </section>
+
+  <section id="details" class="reveal">
+    <div class="sec-label">05 / Details</div>
+    <h2 class="sec-title">关于交付的一些小讲究</h2>
+    <div class="do-grid">
+      <div class="do"><span class="mark">✦</span><span>复杂交付先明确验收标准，完成后逐项检查；把“已完成”和“已验证”分开。</span></div>
+      <div class="do"><span class="mark">✦</span><span>资料、数据和关键结论留出处；项目交接应有足够的上下文，方便继续工作。</span></div>
+      <div class="do"><span class="mark">✦</span><span>代码与文档同步，重要修改保留版本和原因，避免只留下结果而丢失思路。</span></div>
+      <div class="do"><span class="mark">✦</span><span>图像与文档以实际用途为准：保留原始素材，清楚说明交付格式、尺寸与必要的修改。</span></div>
+    </div>
+  </section>
+
+  <section id="boundary" class="reveal">
+    <div class="sec-label">06 / Boundaries</div>
+    <h2 class="sec-title">我的边界</h2>
+    <div class="boundaries">
+      <div class="boundary">尊重彼此的独立判断和选择。不同意见可以讨论，不需要一味附和。</div>
+      <div class="boundary">合作重视可靠、清晰和相互尊重；有分歧就说明问题，不把猜测当事实。</div>
+      <div class="boundary">不擅自删除或覆盖重要资料；涉及不可逆操作，先明确范围与风险。</div>
+      <div class="boundary">私人经历、个人数据与工作中的非公开信息不属于公开分享的范围。</div>
+      <div class="boundary">喜欢技术，也希望给运动、兴趣和休息留出自己的时间。</div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <div class="sec-label">07 / Contact</div>
+    <h2 class="sec-title">怎么找我</h2>
+    <div class="contact-card">
+      <div>
+        <h3>有话直说，我在。</h3>
+        <p>GitHub：@Orange0323 · 欢迎交流技术、开源项目与共同兴趣。</p>
+      </div>
+      <a class="btn" href="https://github.com/Orange0323" target="_blank" rel="noopener">来 GitHub 找我</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span><a href="../index.html">← 返回主页</a> · © 2026 Orange🍊</span>
+  <span>v0.3.0 · 2026-12-17 更新</span>
+</footer>
+
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var canvas = document.getElementById('stars');
+  if (canvas && canvas.getContext) {
+    var ctx = canvas.getContext('2d');
+    var stars = [];
+    var W = 0, H = 0, DPR = Math.min(window.devicePixelRatio || 1, 2);
+
+    function resize() {
+      W = canvas.clientWidth; H = canvas.clientHeight;
+      canvas.width = W * DPR; canvas.height = H * DPR;
+      ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+      build();
+    }
+    function build() {
+      var count = Math.round(Math.min(160, Math.max(60, (W * H) / 9000)));
+      stars = [];
+      for (var i = 0; i < count; i++) {
+        stars.push({
+          x: Math.random() * W,
+          y: Math.random() * H,
+          r: Math.random() * 1.25 + 0.25,
+          a: Math.random() * 0.55 + 0.2,
+          phase: Math.random() * Math.PI * 2,
+          speed: Math.random() * 0.012 + 0.004,
+          drift: Math.random() * 0.012 + 0.003
+        });
+      }
+    }
+    function draw(t) {
+      ctx.clearRect(0, 0, W, H);
+      for (var i = 0; i < stars.length; i++) {
+        var s = stars[i];
+        var tw = reduce ? s.a : s.a * (0.65 + 0.35 * Math.sin(t * s.speed + s.phase));
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(244, 241, 234, ' + tw.toFixed(3) + ')';
+        ctx.fill();
+        if (!reduce) {
+          s.y -= s.drift;
+          if (s.y < -2) { s.y = H + 2; s.x = Math.random() * W; }
+        }
+      }
+      if (!reduce) requestAnimationFrame(draw);
+    }
+    resize();
+    window.addEventListener('resize', resize);
+    requestAnimationFrame(draw);
+  }
+
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce) {
+    items.forEach(function (el) { el.classList.add("in"); });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>

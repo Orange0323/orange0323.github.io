@@ -1,19 +1,20 @@
 # orange0323.github.io
 
-橙子 · Orange🍊的个人说明书 · GitHub Pages 个人主页。
+橙子 · Orange🍊 的个人主页。
 
-当前内容版本：v0.2.2（2026-12-17）。公开介绍个人兴趣、近期项目、做事与沟通偏好；不包含私人经历或非公开工作信息。
-
-- 线上地址：https://orange0323.github.io/
+- 个人门户：https://orange0323.github.io/
+- 个人说明书：https://orange0323.github.io/about/
 - 仓库：https://github.com/Orange0323/orange0323.github.io
-- 技术形态：单文件纯静态站点（`index.html`，内联 CSS/JS，无外部依赖），无需构建
-- 发布方式：`main` 分支根目录直出，`.nojekyll` 关闭 Jekyll 处理
+- 当前版本：v0.3.0（2026-12-17）
+- 技术形态：纯静态多页面，每页自包含 HTML、内联 CSS/JS、零外部资源依赖。
+- 发布方式：`main` 分支根目录直出，保留 `.nojekyll`，无需构建。
 
 ## 目录
 
 | 路径 | 说明 |
 |---|---|
-| `index.html` | 站点全部内容（结构 / 样式 / 星空脚本） |
+| `index.html` | 个人门户与导航 |
+| `about/index.html` | 完整个人说明书 |
 | `docs/requirements.md` | 需求台账 |
 | `docs/worklog.md` | 工作记录 |
 | `docs/acceptance.md` | 验收记录 |
@@ -22,4 +23,4 @@
 
 ## 本地改稿
 
-直接用编辑器改 `index.html`，浏览器双击打开预览；改完 `git add / commit / push`，约 1 分钟内 Pages 自动重建。
+可直接打开各 HTML 文件预览，或用本地静态 HTTP 服务。页面以相对链接互相导航，支持本地文件预览和 GitHub Pages。新增个人内容可独立放入主题目录，不提前建立空页面；独立项目仍可在各自仓库开发。修改后提交 main 触发 Pages 部署。
