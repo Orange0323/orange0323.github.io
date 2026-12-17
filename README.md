@@ -1,0 +1,23 @@
+# Cheeee00.github.io
+
+小陈总的个人说明书 · GitHub Pages 个人主页。
+
+- 线上地址：https://cheeee00.github.io/
+- 仓库：https://github.com/Cheeee00/Cheeee00.github.io
+- 技术形态：单文件纯静态站点（`index.html`，内联 CSS/JS，无外部依赖），无需构建
+- 发布方式：`main` 分支根目录直出，`.nojekyll` 关闭 Jekyll 处理
+
+## 目录
+
+| 路径 | 说明 |
+|---|---|
+| `index.html` | 站点全部内容（结构 / 样式 / 星空脚本） |
+| `docs/requirements.md` | 需求台账 |
+| `docs/worklog.md` | 工作记录 |
+| `docs/acceptance.md` | 验收记录 |
+| `TODO.md` | 待办 |
+| `TIPS.md` | 踩坑沉淀 |
+
+## 本地改稿
+
+直接用编辑器改 `index.html`，浏览器双击打开预览；改完 `git add / commit / push`，约 1 分钟内 Pages 自动重建。
