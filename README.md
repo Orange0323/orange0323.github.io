@@ -1,8 +1,8 @@
 # Cheeee00.github.io
 
-小陈总的个人说明书 · GitHub Pages 个人主页。
+橙子 · Orange🍊的个人说明书 · GitHub Pages 个人主页。
 
-当前内容版本：v0.2（2026-12-17）。公开介绍个人兴趣、近期项目、做事与沟通偏好；不包含私人经历或非公开工作信息。
+当前内容版本：v0.2.1（2026-12-17）。公开介绍个人兴趣、近期项目、做事与沟通偏好；不包含私人经历或非公开工作信息。
 
 - 线上地址：https://cheeee00.github.io/
 - 仓库：https://github.com/Cheeee00/Cheeee00.github.io

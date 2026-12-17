@@ -24,3 +24,10 @@
 - 内容提交：[31769d9](https://github.com/Cheeee00/Cheeee00.github.io/commit/31769d962fa11608a367e258f02c3d3caa6db798)。
 - Pages 部署：[运行记录](https://github.com/Cheeee00/Cheeee00.github.io/actions/runs/50088875843)，GitHub Actions API 返回 completed / success，head_sha 对应上述内容提交。
 - 本次未使用其他浏览器替代 ego-browser；待本机补做线上 HTTP 200、页面版本及桌面/手机截图验收。
+
+## R3 · v0.2.1（2026-12-17）
+| 验收项 | 实测 | 结论 |
+|---|---|---|
+| 公开称呼 | 源码检查：index.html 不含旧称呼，包含 Orange🍊，标题、描述、首屏、称呼字段及页脚已改 | 通过（静态） |
+| 技术形态 | 原 CSS/JS 内容一致，未新增资源 | 通过（静态） |
+| 线上及响应式 | 当前无 ego-browser，尚未进行浏览器实测 | 待验收 |
