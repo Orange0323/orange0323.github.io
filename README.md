@@ -1,11 +1,11 @@
-# Cheeee00.github.io
+# orange0323.github.io
 
 橙子 · Orange🍊的个人说明书 · GitHub Pages 个人主页。
 
-当前内容版本：v0.2.1（2026-12-17）。公开介绍个人兴趣、近期项目、做事与沟通偏好；不包含私人经历或非公开工作信息。
+当前内容版本：v0.2.2（2026-12-17）。公开介绍个人兴趣、近期项目、做事与沟通偏好；不包含私人经历或非公开工作信息。
 
-- 线上地址：https://cheeee00.github.io/
-- 仓库：https://github.com/Cheeee00/Cheeee00.github.io
+- 线上地址：https://orange0323.github.io/
+- 仓库：https://github.com/Orange0323/orange0323.github.io
 - 技术形态：单文件纯静态站点（`index.html`，内联 CSS/JS，无外部依赖），无需构建
 - 发布方式：`main` 分支根目录直出，`.nojekyll` 关闭 Jekyll 处理
 
