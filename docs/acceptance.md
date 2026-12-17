@@ -18,5 +18,9 @@
 | 内容与隐私 | 按公开范围人工审阅新文案，未新增私密联系方式、住址、财务及内部信息 | 通过（本次新增内容） |
 | 桌面布局 | 原样式未改；当前无 ego-browser，未实测桌面渲染 | 待验收 |
 | 手机布局 | 原响应式规则未改；当前无 ego-browser，未实测手机渲染 | 待验收 |
-| 线上 HTTP 200 与 v0.2 | 提交前未验证新版本；待发布后检查 | 待验收 |
-| 文档及提交记录 | 已准备同步文档；提交后复核 main | 待复核 |
+| 线上 HTTP 200 与 v0.2 | Pages 构建部署成功（见下）；未通过 ego-browser 实测 HTTP 200 和线上内容 | 待浏览器验收 |
+| 文档及提交记录 | 已复核 main 指向内容提交；compare 显示 6 个预期文件修改，远端 index.html 含 v0.2 与多 Agent 协作工作台 | 通过 |
+
+- 内容提交：[31769d9](https://github.com/Cheeee00/Cheeee00.github.io/commit/31769d962fa11608a367e258f02c3d3caa6db798)。
+- Pages 部署：[运行记录](https://github.com/Cheeee00/Cheeee00.github.io/actions/runs/50088875843)，GitHub Actions API 返回 completed / success，head_sha 对应上述内容提交。
+- 本次未使用其他浏览器替代 ego-browser；待本机补做线上 HTTP 200、页面版本及桌面/手机截图验收。
