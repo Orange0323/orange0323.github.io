@@ -310,7 +310,7 @@
   .hero-actions .secondary { color: #f4f1ea; border: 1px solid rgba(244,241,234,.35); background: transparent; }
   .portal { padding-top: 48px; padding-bottom: 24px; }
   .portal section { padding: 30px 0 42px; }
-  .portal-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; margin-top: 22px; }
+  .portal-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; margin-top: 22px; }
   .portal-link { display: flex; flex-direction: column; min-height: 180px; text-decoration: none; }
   .portal-link .go { margin-top: auto; padding-top: 24px; color: #785519; font-size: 14px; font-weight: 600; }
   .portal-link:focus-visible, a:focus-visible { outline: 3px solid #b47a23; outline-offset: 4px; }
@@ -366,7 +366,7 @@
       <a class="btn secondary" href="#explore">看看我在做什么</a>
     </div>
   </div>
-  <div class="hero-meta"><span>v0.3.1 · 2026-12-17</span><span>持续更新</span></div>
+  <div class="hero-meta"><span>v0.3.2 · 2026-12-18</span><span>持续更新</span></div>
 </header>
 <main class="portal">
   <section id="explore">
@@ -384,6 +384,12 @@
         <h3>GitHub</h3>
         <p>我的公开代码仓库和技术实践。</p>
         <span class="go">查看公开项目 ↗</span>
+      </a>
+      <a class="card portal-link" href="https://magpie.orange0323.dpdns.org/" target="_blank" rel="noopener noreferrer">
+        <div class="ico" aria-hidden="true">✦</div>
+        <h3>Magpie · 模型网关</h3>
+        <p>我的 AI 模型网关入口，统一管理模型与账号；需要授权登录。</p>
+        <span class="go">访问 Magpie ↗</span>
       </a>
     </div>
   </section>
@@ -417,7 +423,7 @@
     </div>
   </section>
 </main>
-<footer><span>© 2026 Orange🍊 · 个人主页</span><span>v0.3.1 · 2026-12-17 更新</span></footer>
+<footer><span>© 2026 Orange🍊 · 个人主页</span><span>v0.3.2 · 2026-12-18 更新</span></footer>
 <script>
 (function () {
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;

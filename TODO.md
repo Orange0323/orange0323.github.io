@@ -12,3 +12,4 @@
 
 - [x] R5：个人门户与个人说明书分离、同仓库双向导航（v0.3.0）
 - [ ] R5：用 ego-browser 验证根目录与 /about/ 的 HTTP 200、双向跳转和桌面/手机布局
+- [ ] R6：用 ego-browser 验证 Pages 线上首页显示 Magpie 入口（v0.3.2）

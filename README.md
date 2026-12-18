@@ -7,7 +7,7 @@
 - 精选项目入口：https://orange0323.github.io/#projects
 - AgentOrbit 独立演示：https://orange0323.github.io/agent-orbit/#orbit
 - 仓库：https://github.com/Orange0323/orange0323.github.io
-- 当前版本：v0.3.1（2026-12-17）
+- 当前版本：v0.3.2（2026-12-18）
 - 技术形态：纯静态多页面，每页自包含 HTML、内联 CSS/JS、主页项目预览引用同域名下的独立项目 SVG；其余页面保持自包含。
 - 发布方式：`main` 分支根目录直出，保留 `.nojekyll`，无需构建。
 
