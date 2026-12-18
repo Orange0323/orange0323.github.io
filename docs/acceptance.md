@@ -56,5 +56,5 @@
 |---|---|---|---|
 | 首页入口 | 首页可见 Magpie 卡片并指向公网 UI | 源码新增卡片 `https://magpie.orange0323.dpdns.org/` | 通过（源码） |
 | 公开边界 | 不含内网 IP、端口、账号标识、秘密 | 仅含公网域名与通用用途说明 | 通过（发布前扫描） |
-| 版本 | 首页与 README 均为 v0.3.2 | 待复核 | 待验 |
-| Pages 线上 | 线上首页返回 200 并显示 Magpie 入口 | 待部署后用 ego-browser 实测 | 待验 |
+| 版本 | 首页与 README 均为 v0.3.2 | 源码复核：`index.html` 首屏/页脚与 `README.md` 均为 v0.3.2（2026-12-18） | 通过 |
+| Pages 线上 | 线上首页返回 200 并显示 Magpie 入口 | Ego Browser 实测 `https://orange0323.github.io/`：标题 `Orange🍊 | 橙子的个人主页`，页面显示 `v0.3.2 · 2026-12-18`、`Magpie · 模型网关` 和“访问 Magpie ↗”入口；Pages 构建 `4fa41ef` 状态 `built` | 通过 |
